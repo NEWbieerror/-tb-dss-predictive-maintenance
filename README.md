@@ -88,16 +88,3 @@ Browser akan otomatis terbuka di `http://localhost:8501`
 
 ---
 
-## 🖥️ Presentasi
-
-Buka file `Presentasi_TB_DSS.html` di browser apapun (Chrome/Edge/Firefox).  
-Gunakan tombol `←` `→` atau keyboard untuk navigasi antar slide.
-
----
-
-## 👤 Informasi Mahasiswa
-
-- **Nama:** Muhammad Farhan  
-- **NIM:** 2210933014  
-- **Mata Kuliah:** Sistem Pendukung Keputusan  
-- **Tahun:** 2025/2026
